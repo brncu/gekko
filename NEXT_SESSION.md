@@ -1,6 +1,6 @@
 # NEXT SESSION — Gekko
 
-**Abra o Claude Code em `D:\Workspaces\LIFE_OS`** (não em System32).
+**Trabalhe a partir da pasta `D:\Workspaces\LIFE_OS`.**
 
 ## ⚠️ Escopo: SIMPLES
 App pessoal para **um amigo** marcar as coisas dele (tarefas, agenda, lembretes). Nada de extras. Ver "Decisão de escopo" em PROGRESS.md.

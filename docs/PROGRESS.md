@@ -41,7 +41,7 @@ Ver os pré-requisitos P1–P8 em MASTER_PLAN.md e depois a Fase 1.
 | 2026-11-26 | O Supabase CLI 3.x sugere um "experimental stack" e pede para perguntar ao usuário | Não adotado; mantido o stack padrão (estável). Reavaliar se for preciso rodar vários projetos em paralelo |
 | 2026-11-26 | O hook GateGuard (ECC) exige justificativa em cada arquivo novo, o que deixa o scaffold lento | Informativo; o usuário pode configurar `GATEGUARD_EXEMPT_GLOBS` para `D:/Workspaces/LIFE_OS/**` |
 | 2026-11-25 | pnpm, Supabase CLI, gh CLI, Vercel CLI ausentes (Vercel e Supabase têm MCP conectado) | Aberto: instalar na Fase 1 |
-| 2026-11-25 | Sessão do Claude aberta em `C:\Windows\System32`; o projeto foi criado em `D:\Workspaces\LIFE_OS` | Informativo: abrir as próximas sessões na pasta do projeto |
+| 2026-11-25 | Projeto criado em `D:\Workspaces\LIFE_OS` | Informativo |
 
 ## Decisões
 ADR-001 a ADR-008 propostas (ARCHITECTURE.md §11).

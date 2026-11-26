@@ -32,7 +32,7 @@
 
 ## Fases
 
-Complexidade: S (≤1 sessão), M (2–3), L (4–6), XL (6+). As sessões são de trabalho com Claude e servem como estimativa relativa, não como prazo.
+Complexidade: S (≤1 sessão), M (2–3), L (4–6), XL (6+). As sessões de trabalho servem como estimativa relativa, não como prazo.
 
 | Fase | Entregas | Depende de | Complexidade | Critério de conclusão |
 |---|---|---|---|---|
