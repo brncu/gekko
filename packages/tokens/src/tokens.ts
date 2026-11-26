@@ -7,8 +7,8 @@ const dark = {
   border: "#26262A",
   text: "#EDEDEF",
   textMuted: "#8B8B93",
-  accent: "#8FB3A0",
-  accentAlt: "#7FA3D9",
+  accent: "#E0A36A", // laranja do corpo do gecko (logo)
+  accentAlt: "#8FB3A0", // sálvia — contraponto frio, uso secundário
   success: "#6FBF8E",
   warning: "#D9B36C",
   danger: "#E07A7A",
@@ -21,8 +21,8 @@ const light: typeof dark = {
   border: "#E4E4DF",
   text: "#1C1C1E",
   textMuted: "#6B6B70",
-  accent: "#4F7A65",
-  accentAlt: "#3C64A8",
+  accent: "#A85A24", // laranja gecko escurecido para AA sobre branco
+  accentAlt: "#4F7A65",
   success: "#2F8A55",
   warning: "#A9781F",
   danger: "#C0443F",

@@ -18,12 +18,14 @@ Para evitar a cara de template: sem gradientes roxos, sem cards flutuantes com s
 | `border` | #26262A | #E4E4DF |
 | `text` | #EDEDEF | #1C1C1E (grafite) |
 | `text-muted` | #8B8B93 | #6B6B70 |
-| `accent` (sálvia) | #8FB3A0 | #4F7A65 |
-| `accent-alt` (azul) | #7FA3D9 | #3C64A8 |
+| `accent` (laranja Gekko, do logo) | #E0A36A | #A85A24 |
+| `accent-alt` (sálvia, secundário) | #8FB3A0 | #4F7A65 |
 | `success` / `warning` / `danger` | #6FBF8E / #D9B36C / #E07A7A | #2F8A55 / #A9781F / #C0443F |
 
-- O accent é escolhido pelo usuário (sálvia ou azul) em Configurações.
-- Contraste mínimo AA (4.5:1 para texto). Validar com ferramenta na Fase 1.
+- Accent fixo = laranja do logo Gekko (decisão de 2026-11-26). No light ele é escurecido para AA. Teste em `packages/tokens` garante contraste ≥ 4.5 e matiz 15°–40°.
+- Logo: gecko-leopardo (corpo ~#E0A36A, manchas ~#8E4B2E, barriga ~#F7E08A), valores aproximados tirados de captura. O gecko serve de ícone do app/favicon; na UI o nome vai em Geist, sem o contorno do logo. Arquivos PNG/SVG pendentes (exportar do Canva para `apps/web/public/`).
+- Contraste mínimo AA (4.5:1 para texto), validado automaticamente em `packages/tokens/src/tokens.test.ts`.
+- Atenção: `warning` (#D9B36C) e `accent` são próximos no dark. Nunca usar warning sem ícone/texto (estado não depende só de cor).
 - Áreas da vida (estudos, trabalho, academia…) têm uma cor discreta por área, usada só em marcadores pequenos.
 
 ## 3. Tipografia
