@@ -30,10 +30,11 @@ pnpm --filter @gekko/web dev
 2. Confirmar com o amigo quais módulos ele quer de verdade (proposta mínima: tarefas + agenda + lembretes).
 
 ## Próxima tarefa exata
-### Deploy (em andamento, 2026-11-27): nas contas do usuário, transferíveis ao amigo depois
+### Deploy (no ar desde 2026-11-27): https://gekko-guilherme-silva4.vercel.app, nas contas do usuário, transferíveis ao amigo depois
+- GitHub: https://github.com/brncu/gekko (privado, branch main).
 - Supabase nuvem: projeto `gekko` (ref `nbugzljjtostqrfpazun`, sa-east-1, grátis). As 4 migrations foram aplicadas via MCP (os nomes no histórico remoto diferem dos arquivos locais: usar MCP `apply_migration` para as próximas, ou reconciliar antes de usar `supabase db push`).
 - Vercel: projeto `gekko` (`prj_1pQXuOLupVKfGNVdVV5cjBMAMeWw`, team guilherme-silva4), rootDirectory `apps/web`, Node 24, variáveis NEXT_PUBLIC_SUPABASE_* configuradas, Vercel Authentication só em previews.
-- Falta: repositório GitHub privado → push → conectar à Vercel → primeiro deploy. No Supabase, em Auth: Site URL = URL da Vercel e "Confirm email" desligado (o SMTP padrão não entrega e-mails para fora do time).
+- Pendente (manual, no painel do Supabase → Authentication): desligar "Confirm email" (o SMTP padrão não entrega e-mails para fora do time) e definir Site URL = https://gekko-guilherme-silva4.vercel.app. Depois que o amigo se cadastrar, considerar desligar "Allow new users to sign up".
 
 Tarefas prontas (2026-11-27). Próximo, a combinar com o amigo:
 - **Colocar no ar** para ele usar: Supabase na nuvem + Vercel, nas contas dele; aplicar as migrations e configurar as variáveis.
