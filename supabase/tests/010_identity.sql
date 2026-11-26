@@ -25,7 +25,7 @@ reset role;
 select is((select display_name from public.profiles where id = tests.id('a')), 'Ana', 'A editou o próprio perfil');
 select is((select display_name from public.profiles where id = tests.id('b')), 'beto', 'A não editou o perfil de B');
 select is((select theme from public.user_preferences where user_id = tests.id('b')), 'system', 'A não editou preferências de B');
-select is((select count(*)::int from public.user_preferences), 2, 'delete de A não apagou nada');
+select is((select count(*)::int from public.user_preferences where user_id in (tests.id('a'), tests.id('b'))), 2, 'delete de A não apagou nada');
 
 -- anônimo
 set local role anon;

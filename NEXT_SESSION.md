@@ -30,7 +30,9 @@ pnpm --filter @gekko/web dev
 2. Confirmar com o amigo quais módulos ele quer de verdade (proposta mínima: tarefas + agenda + lembretes).
 
 ## Próxima tarefa exata
-**Tarefas** (núcleo do app): migration `tasks` simples (title, done, due_date, owner_id, workspace_id opcional) + pgTAP de RLS → tela na home: adicionar, marcar como feita, apagar.
+Tarefas prontas (2026-11-27). Próximo, a combinar com o amigo:
+- **Colocar no ar** para ele usar: Supabase na nuvem + Vercel, nas contas dele; aplicar as migrations e configurar as variáveis.
+- Ou mais funções: lembretes, agenda, compartilhar tarefa num espaço pela tela (o banco já suporta).
 
 ## Instruções
 1. Ler PROGRESS.md e este arquivo.

@@ -18,8 +18,10 @@
 
 | 2026-11-27 | Login no web: e-mail + senha (Supabase Auth via `@supabase/ssr`), `proxy.ts` protege rotas e renova a sessão, `/entrar` (entrar/criar conta), "Olá, nome" + Sair. `credentialsSchema` no core (senha ≥ 8, também no `config.jsonc`). `cacheComponents` desligado para simplificar | core 10/10; typecheck 3/3; build ✓; fluxo HTTP 6/6 (redirects, signup, senha fraca 422, página logada) |
 
+| 2026-11-27 | **Tarefas**: migration `tasks` (título, data opcional, concluída; pessoal ou de espaço; dono imutável via grant de colunas), tela na home (adicionar, concluir/desmarcar, apagar, "Atrasada", estado vazio, error.tsx). `taskInputSchema` simplificado (título + data) | core 9/9; pgTAP 45/45; typecheck 5/5; build ✓; ponta a ponta via form sem JS 8/8 |
+
 ## Em desenvolvimento
-Nada em aberto. Próximo passo: tarefas (ver NEXT_SESSION.md).
+Nada em aberto. Próximo passo: ver NEXT_SESSION.md.
 
 ## Decisão de escopo (2026-11-27)
 O usuário pediu para manter o projeto **simples**: é um app pessoal para um amigo marcar as coisas dele, não um produto grande. Regras a partir de agora:
