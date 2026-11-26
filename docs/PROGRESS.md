@@ -13,8 +13,17 @@
 | 2026-11-26 | Docker Desktop 29.9.3 + Supabase local no ar (Postgres 17.12, `supabase start -x logflare,vector`): 12 containers, ~1,9 GB de RAM. Extensões pgtap, pg_cron, pg_trgm e unaccent disponíveis | `docker exec … psql` |
 | 2026-11-26 | `apps/web`: Next.js 16.4 + React 19.3 + Tailwind 4.3 integrado ao monorepo; tokens injetados como `--lo-*` → utilitários Tailwind; tema segue o sistema; página inicial sem botões falsos | `pnpm turbo run test typecheck` 5/5 ✓; `next build` ✓ |
 
+| 2026-11-26 | Renomeado para **Gekko** (pacotes `@gekko/*`, prefixo CSS `--gk-*`); accent laranja do logo | commits 7469675, 99acff3 |
+| 2026-11-27 | Migrations `base`, `identity` e `workspaces` (versão **simples**: sem activity_log, sem revoke_invite), com RLS em todas as tabelas, convite por token (hash sha256), limite de 10 (RPC + trigger) | `supabase test db`: 4 arquivos, 32/32 ✓; `supabase db lint`: 0 erros |
+
 ## Em desenvolvimento
-Nada em aberto. Próximo passo: migrations 1–3 com pgTAP (ver NEXT_SESSION.md).
+Nada em aberto. Próximo passo: login (Supabase Auth) no web (ver NEXT_SESSION.md).
+
+## Decisão de escopo (2026-11-27)
+O usuário pediu para manter o projeto **simples**: é um app pessoal para um amigo marcar as coisas dele, não um produto grande. Regras a partir de agora:
+- Priorizar o mínimo útil: tarefas + agenda + lembretes.
+- Os outros módulos do FEATURES.md só entram se o amigo pedir.
+- Sem P1, sem extras "por via das dúvidas".
 
 ## Pendente
 Ver os pré-requisitos P1–P8 em MASTER_PLAN.md e depois a Fase 1.
@@ -37,4 +46,5 @@ ADR-001 a ADR-008 propostas (ARCHITECTURE.md §11).
 using-superpowers (bootstrap), princípios do ponytail. Nenhuma skill de implementação.
 
 ## Testes executados
-- 2026-11-26: Vitest em core (6/6) e tokens (4/4, incluindo contraste WCAG AA dos dois temas); typecheck em todos os pacotes; `next build` de produção.
+- 2026-11-26: Vitest em core (6/6) e tokens (8/8, incluindo contraste WCAG AA e matiz da marca); typecheck em todos os pacotes; `next build` de produção.
+- 2026-11-27: pgTAP 32/32 (RLS ligado em tudo; identidade 12; espaços 18). Observação: a rodada "vermelha" antes das migrations foi interrompida, então não foi vista falhando.
