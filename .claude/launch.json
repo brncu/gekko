@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "gekko-web",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["--filter", "@gekko/web", "start"],
+      "port": 3000
+    }
+  ]
+}

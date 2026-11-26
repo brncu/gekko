@@ -16,8 +16,10 @@
 | 2026-11-26 | Renomeado para **Gekko** (pacotes `@gekko/*`, prefixo CSS `--gk-*`); accent laranja do logo | commits 7469675, 99acff3 |
 | 2026-11-27 | Migrations `base`, `identity` e `workspaces` (versão **simples**: sem activity_log, sem revoke_invite), com RLS em todas as tabelas, convite por token (hash sha256), limite de 10 (RPC + trigger) | `supabase test db`: 4 arquivos, 32/32 ✓; `supabase db lint`: 0 erros |
 
+| 2026-11-27 | Login no web: e-mail + senha (Supabase Auth via `@supabase/ssr`), `proxy.ts` protege rotas e renova a sessão, `/entrar` (entrar/criar conta), "Olá, nome" + Sair. `credentialsSchema` no core (senha ≥ 8, também no `config.jsonc`). `cacheComponents` desligado para simplificar | core 10/10; typecheck 3/3; build ✓; fluxo HTTP 6/6 (redirects, signup, senha fraca 422, página logada) |
+
 ## Em desenvolvimento
-Nada em aberto. Próximo passo: login (Supabase Auth) no web (ver NEXT_SESSION.md).
+Nada em aberto. Próximo passo: tarefas (ver NEXT_SESSION.md).
 
 ## Decisão de escopo (2026-11-27)
 O usuário pediu para manter o projeto **simples**: é um app pessoal para um amigo marcar as coisas dele, não um produto grande. Regras a partir de agora:

@@ -8,7 +8,8 @@ App pessoal para **um amigo** marcar as coisas dele (tarefas, agenda, lembretes)
 ## Estado atual (2026-11-27)
 - Monorepo pnpm 12 + Turborepo: `@gekko/core` (Zod), `@gekko/tokens` (cores do logo), `@gekko/web` (Next 16.4, Tailwind 4).
 - Supabase local (Docker): migrations `base`, `identity` (profiles, user_preferences, trigger de signup) e `workspaces` (espaços, membros, convites, limite de 10). pgTAP 32/32.
-- Sem login no web ainda.
+- Login no web funcionando (e-mail + senha, `/entrar`, `proxy.ts`). `apps/web/.env.local` é gerado a partir do `supabase status` (está no gitignore).
+- O Playwright MCP não roda aqui (Chrome não instalado). Testes de fluxo foram feitos por HTTP.
 
 ## Arquivos importantes
 - `supabase/migrations/*`, `supabase/tests/*`
@@ -29,7 +30,7 @@ pnpm --filter @gekko/web dev
 2. Confirmar com o amigo quais módulos ele quer de verdade (proposta mínima: tarefas + agenda + lembretes).
 
 ## Próxima tarefa exata
-**Login no web** (Supabase Auth, e-mail + senha / magic link) com `@supabase/ssr`: páginas de entrar/cadastrar, middleware de sessão e logout. Os e-mails locais chegam no Mailpit (http://127.0.0.1:54324). Depois: **tarefas** (migration + tela), que é o núcleo do app.
+**Tarefas** (núcleo do app): migration `tasks` simples (title, done, due_date, owner_id, workspace_id opcional) + pgTAP de RLS → tela na home: adicionar, marcar como feita, apagar.
 
 ## Instruções
 1. Ler PROGRESS.md e este arquivo.
